@@ -5,7 +5,7 @@
 * **Język programowania:** Python
 * **Środowisko:** Jupyter Notebook
 
-## Uruchomienie
+## Uruchomienie 
 
 Wskazane jest stworzenie środowiska `.venv` z Pythonem 3.10 i zainstalowanymi pakietami.
 
@@ -37,4 +37,4 @@ Projekt bazuje na analizie następujących publikacji naukowych:
 
 1. Bilski J.M., Jastrzębska A., *CALIMERA: A new early time series classification method*, Information Processing & Management, Vol. 60 (5) (2023).
 2. Renault A., Bondu A., Cornuéjols A., Lemaire V., *Early Classification of Time Series: A Survey and Benchmark*, Transactions on Machine Learning Research, arXiv:2406.18332 (2025).
-3. Xing, Z., Pei, J., Yu, P.S., *Early classification on time series*, Knowledge and Information Systems 31, 105–127 (2012).
+3. Xing, Z., Pei, J., Yu, P.S., *Early classification on time series*, Knowledge and Information Systems 31, 105-127 (2012).
