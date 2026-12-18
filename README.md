@@ -1,0 +1,1 @@
+# Projekt-tematyczny---wczesna-klasyfikacja-szereg-w-czasowych
