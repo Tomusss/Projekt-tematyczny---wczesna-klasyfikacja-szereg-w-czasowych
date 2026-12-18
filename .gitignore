@@ -1,0 +1,16 @@
+__pycache__
+.ipynb_checkpoints/
+.venv/
+venv/
+build/
+.quarto/
+materialy/
+Raport.tex
+Raport_files/
+
+data/*
+!data/.gitkeep
+
+**/*.quarto_ipynb
+
+/.quarto/

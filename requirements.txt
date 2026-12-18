@@ -1,0 +1,13 @@
+# requirements.txt
+git+https://github.com/ML-EDM/ml_edm@93ffd9380dc80b30f258e833ad847aa2bdb0559b
+aeon==1.0.0
+scikit-learn==1.5.2
+numpy==1.23.5
+scipy==1.10.1
+pandas==2.0.0
+matplotlib
+matplotlib-inline
+Jinja2
+ipykernel
+plotly
+jupyterlab
